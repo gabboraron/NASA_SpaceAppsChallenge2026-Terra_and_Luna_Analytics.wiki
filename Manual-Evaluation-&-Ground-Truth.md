@@ -1,14 +1,14 @@
-#Manual Evaluation & Ground Truth
+# Manual Evaluation & Ground Truth
 
-##Overview
+## Overview
 To ensure the high reliability of our selected Zones of Interest (AOIs) and to establish a robust baseline for model accuracy, we conducted a rigorous analog visual interpretation. This step was critical to validate the spatial geometry, spectral response, and phenological signatures of the four target type zone of nectar/pollen sources before scaling to automated algorithms.
 
-##Methodology and Agile Screening Note
+## Methodology and Agile Screening Note
 Due to the strict 48-hour time constraint of this project sprint, a massive volume of multi-temporal satellite imagery had to be rapidly screened, processed, and evaluated.
 
 **Based on the manual validation combining multi-spectral (Sentinel-2) and radar (SAR) reference imagery, our software's model demonstrably performs at an accuracy level aligned with the operational requirements of the use case. The model consistently separates key phenological stages and distinct land-cover classes in full alignment with ground-truth conditions.**
 
-##Multi-spectral and phenological validation multi-panel grid
+## Multi-spectral and phenological validation multi-panel grid
 To maximize efficiency, all analog validations and spectral layer renderings were executed directly within the ESA Copernicus Data Space Ecosystem (Browser). Consequently, we deliberately bypassed the time-consuming process of downloading raw data archives to construct standalone tiles and deploy custom geospatial layers in traditional desktop GIS software (e.g., QGIS, ArcGIS). The Copernicus Browser provided the necessary agility and on-the-fly processing power to perform our manual validation at scale without sacrificing scientific accuracy.
 
 <img width="2400" height="1792" alt="4_Multi-Spectral Phenological Validaiton" src="https://github.com/user-attachments/assets/23a07568-88a0-4901-a388-552741da69ac" />
@@ -60,5 +60,5 @@ P07-P11-C- Arable Land - 2026-05-20 NDVI
 * High NDVI (Lime): The active winter crops show a deep, saturated green, validating a high NDVI response.
 * Low NDVI (Orange): The contrasting bare fields yield very low NDVI values, perfectly demonstrating the bimodal nature of arable land during this specific spring phenological window.
 
-##The Strategic Selection of P01–P06 and the Case for Active Sensors (SAR/NISAR)
+## The Strategic Selection of P01–P06 and the Case for Active Sensors (SAR/NISAR)
 For the Orchard target zones (P01–P06), the data was deliberately selected and visually verified to ensure that the True Color, False Color (CIR), and NDVI values within the specific parcel boundaries remain completely uncontaminated by atmospheric interference, providing true Bottom-of-Atmosphere (BOA) surface reflectance. However, the thin cloud cover visible in the broader surrounding area was intentionally kept in the scene to illustrate a critical vulnerability of optical remote sensing: the inherent danger of mosaic clustering and temporal NDVI averaging under partial or cirrus cloud conditions. Relying solely on optical mosaics in such areas would artificially degrade the vegetation signal and lead to false phenological classifications. This specific atmospheric limitation unequivocally demonstrates the necessity of integrating active sensor data, namely Sentinel-1 SAR and the newly operational NISAR. While NISAR's data archive is currently in its early stages with limited historical depth, its initial acquisitions are already proving highly valuable for structural observation. As this dataset expands, this multi-sensor microwave fusion represents a major future breakthrough, ensuring continuous, reliable canopy monitoring and uncompromised time-series analysis regardless of spring weather anomalies.
