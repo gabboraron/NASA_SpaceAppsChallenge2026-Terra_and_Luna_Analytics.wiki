@@ -84,3 +84,4 @@ Sentinel-1 IW VV+VH (RGB Ratio)
 
 Sentinel-1 IW VV+VH (VH Decibel gamma0)
 <img width="2576" height="1664" alt="P01-P06- Orchards - 2026-04-17 SAR VH Decibel" src="https://github.com/user-attachments/assets/0cc462a3-d1d3-4a35-be2b-38a77a8ea010" />
+* This specifically illustrates that in the exact region where optical sensors (Sentinel-2) suffered severe data loss and artificial darkening due to thick cloud shadows, the Sentinel-1 radar signal remains completely unaffected.
