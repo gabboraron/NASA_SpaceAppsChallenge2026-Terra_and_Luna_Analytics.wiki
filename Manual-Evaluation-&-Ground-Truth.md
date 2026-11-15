@@ -9,6 +9,14 @@ To maximize efficiency, all analog validations and spectral layer renderings wer
 
 <img width="2400" height="1792" alt="4_Multi-Spectral Phenological Validaiton" src="https://github.com/user-attachments/assets/23a07568-88a0-4901-a388-552741da69ac" />
 
+Reproducibility:
+1. Open the Open the link.dataspace.copernicus.eu/8tau : This loads the exact Sentinel-2 L2A optical bands, date, and cloud constraints.
+2. Download our Target Zones (aka. parcels.geojson) and the nearby natura2000 zone (aka. natura2000.geojson) from our github repository.
+/Natura 2000 is a pan-European ecological network of protected areas established to ensure the long-term survival of the European Union's most valuable and threatened species and habitats. Strict compliance with its governing legal frameworks—specifically the EU Birds and Habitats Directives—is mandatory for agricultural and land-use projects to prevent ecological degradation and avoid severe legal or financial penalties./_
+-Target zones (parcels.geojson): https://github.com/gabboraron/NASA_SpaceAppsChallenge2026-Terra_and_Luna_Analytics/blob/main/data/parcels.geojson
+-natura2000 zone (natura2000.geojson): https://github.com/gabboraron/NASA_SpaceAppsChallenge2026-Terra_and_Luna_Analytics/blob/main/data/natura2000.geojson
+3. Drag and drop the parcels.geojson and the natura2000.geojson file directly into your Copernicus Browser window to instantly overlay the exact parcel boundaries (P01–P18 and nearby natura2000).
+
 The following matrix defines our manual visual interpretation keys across the selected parcel categories:
 
 | Sample Category | Optimal Phenological Window | Parcel Shape and Geometry | Spatial Texture (True / False Color) | Spectral Response (CIR / NDVI) |
@@ -18,13 +26,10 @@ The following matrix defines our manual visual interpretation keys across the se
 | **Black Locust**<br>(*P12–P15*) | Late leaf-out and flowering surge<br>(*2026-05-20*) | Irregular, broken-line forest patches and narrow shelterbelts | **Closed, uneven**, pale flowering patches | Deep, saturated, slightly mottled red (CIR); high, dark green NDVI (>0.70) |
 | **Grassland**<br>(*P16–P18*) | Early spring vegetative onset<br>(*2026-03-16*) | Variable, often semi-natural boundaries | **Fine herbaceous surface** devoid of woody structures | Subdued pinkish-red (CIR); low-to-moderate green NDVI (0.30–0.50) |
 
-Reproducibility:
-1. Open the Open the link.dataspace.copernicus.eu/8tau : This loads the exact Sentinel-2 L2A optical bands, date, and cloud constraints.
-2. Download our Target Zones (aka. parcels.geojson) and the nearby natura2000 zone (aka. natura2000.geojson) from our github repository.
-/Natura 2000 is a pan-European ecological network of protected areas established to ensure the long-term survival of the European Union's most valuable and threatened species and habitats. Strict compliance with its governing legal frameworks—specifically the EU Birds and Habitats Directives—is mandatory for agricultural and land-use projects to prevent ecological degradation and avoid severe legal or financial penalties./_
--Target zones (parcels.geojson): https://github.com/gabboraron/NASA_SpaceAppsChallenge2026-Terra_and_Luna_Analytics/blob/main/data/parcels.geojson
--natura2000 zone (natura2000.geojson): https://github.com/gabboraron/NASA_SpaceAppsChallenge2026-Terra_and_Luna_Analytics/blob/main/data/natura2000.geojson
-3. Drag and drop the parcels.geojson and the natura2000.geojson file directly into your Copernicus Browser window to instantly overlay the exact parcel boundaries (P01–P18 and nearby natura2000).
+P01-P06-A-  Orchards - 2026-04-17 True Color
+<img width="1755" height="1136" alt="P01-P06-A-  Orchards - 2026-04-17 True Color" src="https://github.com/user-attachments/assets/6163a2a8-ca22-4c91-a30b-6da957624d00" />
+-Exhibits a clear, linear striped texture typical of parallel tree rows and alleys.
+-Thick cloud shadows and thin cirrus clouds nearby demonstrate severe optical interference over the landscape.
 
 **The Strategic Selection of P01–P06 and the Case for Active Sensors (SAR/NISAR)**
 For the Orchard target zones (P01–P06), the data was deliberately selected and visually verified to ensure that the True Color, False Color (CIR), and NDVI values within the specific parcel boundaries remain completely uncontaminated by atmospheric interference, providing true Bottom-of-Atmosphere (BOA) surface reflectance. However, the thin cloud cover visible in the broader surrounding area was intentionally kept in the scene to illustrate a critical vulnerability of optical remote sensing: the inherent danger of mosaic clustering and temporal NDVI averaging under partial or cirrus cloud conditions. Relying solely on optical mosaics in such areas would artificially degrade the vegetation signal and lead to false phenological classifications. This specific atmospheric limitation unequivocally demonstrates the necessity of integrating active sensor data, namely Sentinel-1 SAR and the newly operational NISAR. While NISAR's data archive is currently in its early stages with limited historical depth, its initial acquisitions are already proving highly valuable for structural observation. As this dataset expands, this multi-sensor microwave fusion represents a major future breakthrough, ensuring continuous, reliable canopy monitoring and uncompromised time-series analysis regardless of spring weather anomalies.
