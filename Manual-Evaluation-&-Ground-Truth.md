@@ -69,5 +69,6 @@ _(By comparing these SAR images with the previously evaluated NDVI layer, the cr
 
 Sentinel-1 IW VV+VH (RGB Ratio)
 <img width="1319" height="852" alt="P01-P06- Orchards - 2026-04-17 SAR RGB Ratio" src="https://github.com/user-attachments/assets/5c8d1b97-cdb7-4b75-aec5-7457bc66f3b4" />
-* Target Parcel (Cyan): The structural geometry of the orchards is perfectly maintained. The radar pulse penetrates the thin cirrus clouds, completely ignoring the atmospheric interference that degraded the optical response.
-* Cloud-Covered Zone (Lime Circle): While the optical NDVI image showed a massive, artificial "black hole" (False low NDVI) in the center of the scene due to thick cloud shadow, the SAR composite reveals the uninterrupted structural backscatter of the landscape below.
+<img width="1319" height="852" alt="P01-P06- Orchards - B - 2026-04-17 SAR RGB Ratio" src="https://github.com/user-attachments/assets/8f20c75d-0135-4ef8-a451-09e578d4bd3d" />
+**Target Parcels (Orange Outlines): The structural geometry of the orchards is perfectly maintained. The radar pulse penetrates the thin cirrus clouds, completely ignoring the atmospheric interference that degraded the optical response.**
+**Cloud-Covered Zone (Green Dashed Circle): While the optical NDVI image showed a massive, artificial "black hole" (False low NDVI) in the center of the scene due to thick cloud shadow, the SAR composite reveals the uninterrupted structural backscatter of the landscape below.**
