@@ -8,6 +8,12 @@ Due to the strict 48-hour time constraint of this project sprint, a massive volu
 
 **Based on the manual validation combining multi-spectral (Sentinel-2) and radar (SAR) reference imagery, our software's model demonstrably performs at an accuracy level aligned with the operational requirements of the use case. The model consistently separates key phenological stages and distinct land-cover classes in full alignment with ground-truth conditions.**
 
+## Natura 2000 Exclusion
+<img width="1142" height="768" alt="0_Merged_Natura+Parcels" src="https://github.com/user-attachments/assets/7ba4f5de-3862-4d42-8a9b-1c7602be894d" />
+<img width="2400" height="1792" alt="1_Translation" src="https://github.com/user-attachments/assets/367f186e-5010-4578-8b92-b486ba12cdc7" />
+<img width="1142" height="768" alt="2_Pure_Parcels" src="https://github.com/user-attachments/assets/2f1769d7-dba3-4ba8-a091-0318c566941d" />
+* We masked out designated Natura 2000 protected areas from our working satellite imagery to restrict model validation and land-cover analysis strictly to managed agricultural zones.
+
 ## Multi-spectral and phenological validation multi-panel grid
 To maximize efficiency, all analog validations and spectral layer renderings were executed directly within the ESA Copernicus Data Space Ecosystem (Browser). Consequently, we deliberately bypassed the time-consuming process of downloading raw data archives to construct standalone tiles and deploy custom geospatial layers in traditional desktop GIS software (e.g., QGIS, ArcGIS). The Copernicus Browser provided the necessary agility and on-the-fly processing power to perform our manual validation at scale without sacrificing scientific accuracy.
 
