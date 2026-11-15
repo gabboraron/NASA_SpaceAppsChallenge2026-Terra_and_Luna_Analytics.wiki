@@ -219,7 +219,50 @@ The small team may combine roles, but each placement needs an identifiable opera
 
 Review the funnel and capacity weekly during active flowering. Reassess pricing, participant experience and economics at the end of each crop window. Decide on expansion after the season's evidence is available.
 
-## 10. Sources and evidence boundaries
+## 10. Next steps — protecting bees and validating honey origin
+
+> **Status:** product proposals for after the placement service has been validated. Nothing in this section is built yet.
+
+Each placement in HappyBee already records **where** the colonies stood, **when**, and **what was flowering around them**. Two follow-on modules can reuse that record: one protects the colonies during a placement, the other gives the honey from that placement a verifiable origin.
+
+### 10.1 Pesticide risk analysis
+
+**Goal:** warn beekeepers and growers before a placement exposes colonies to pesticide applications, and keep a shared record when something goes wrong.
+
+| Feature | What it does |
+|---|---|
+| Spray-risk layer | Combines crop type around the site, typical treatment windows for those crops and the foraging radius, then gives each candidate placement a low / medium / high exposure rating |
+| Spray notifications | The grower logs planned applications (product, date, time, parcel) in the booking; the beekeeper is alerted in time to close or move the hives |
+| Agreed protection rules | The booking stores agreed buffer distances, no-spray-during-bloom windows and evening-only application where relevant |
+| Incident log | Colony losses or poisoning symptoms are reported against the placement, with the spray records and dates already attached |
+| Optional residue testing | Through partner laboratories, samples of bee bread, pollen or wax are tested and the results are linked to the placement history |
+
+**Evidence boundary:** satellites do not detect pesticides. The spray-risk layer is an estimate built from crop and calendar information. It supports the conversation between grower and beekeeper. It is not regulatory or agronomic advice, and laboratory results remain the only direct measurement.
+
+### 10.2 Honey origin validation
+
+**Goal:** let a beekeeper show where and when a honey batch was produced, and back the claim with independent laboratory evidence.
+
+| Feature | What it does |
+|---|---|
+| Harvest origin record | Links a honey batch to its apiary locations, placement dates and the flowering evidence (HLS greenness, crop maps) for those weeks |
+| Expected botanical profile | Predicts the likely dominant nectar sources (for example sunflower, rapeseed or black locust/acacia) from what was flowering within foraging range |
+| Laboratory confirmation | An accredited laboratory runs pollen analysis (melissopalynology) and, where needed, adulteration tests. HappyBee compares the result with the expected profile and flags mismatches |
+| Batch ID / QR code | A code on the jar opens the public origin record, so buyers and retailers can check the claim |
+
+**Why it matters:** the EU now requires honey blends to list every country of origin with its share [7], and EU coordinated checks have found a substantial share of imported honey samples suspicious of adulteration [8]. Single-origin, single-flower honeys such as Hungarian acacia honey sell at a premium, so a credible origin record can be worth paying for.
+
+**Possible business model (to be tested):** a per-batch verification fee, or a premium beekeeper tier that includes origin records and discounted laboratory testing through partners.
+
+**Evidence boundary:** a HappyBee origin record is not a certification. It documents placement history; the laboratory analysis is what confirms botanical and geographic origin, and any label claims remain the producer's responsibility under local rules.
+
+### 10.3 Sequencing
+
+1. **During Phase 3:** add spray notifications and the incident log to the booking flow; they cost little and support the pesticide coordination step already in the completion process.
+2. **After the first season:** test the spray-risk layer against the incident log and grower spray records from the pilot.
+3. **With one beekeeper association:** pilot honey origin records on a small number of batches with one partner laboratory, and measure whether buyers or beekeepers will pay for verification.
+
+## 11. Sources and evidence boundaries
 
 1. Feketéné Ferenczi et al. (2025). *The Beekeeping Practice of Transhumance Bee Colonies*. [Hungarian forage-access evidence and Table 6](https://www.mdpi.com/2077-0472/15/13/1405).
 2. HappyBee. [Current capabilities and demo limitations](https://github.com/gabboraron/NASA_SpaceAppsChallenge2026-Terra_and_Luna_Analytics/blob/main/README.md).
@@ -227,6 +270,8 @@ Review the funnel and capacity weekly during active flowering. Reassess pricing,
 4. NASA HLS. [HLSS30 v2.0](https://www.earthdata.nasa.gov/data/catalog/lpcloud-hlss30-2.0).
 5. NASA NSIDC DAAC. [SMAP L4 root-zone soil moisture](https://nsidc.org/data/spl4smgp).
 6. Lana and Environs tourism authority. [Apple orchard area and flowering timing](https://www.merano-suedtirol.it/en/lana-and-environs/info-service/weather-webcams/live-view-from-the-blooming-apple-trees-in-south-tyrol.html).
+7. Directive (EU) 2024/1438 amending the Honey Directive 2001/110/EC. [Country-of-origin labelling for honey blends](https://eur-lex.europa.eu/eli/dir/2024/1438/oj).
+8. European Commission (2023). *EU coordinated action "From the hives"* — checks on honey imported into the EU for adulteration.
 
-Published sources support the attributed context and technical inputs. The launch phases, recruitment targets, commercial tests, conversion assumptions and expansion gates are HappyBee planning proposals.
+Published sources support the attributed context and technical inputs. The launch phases, recruitment targets, commercial tests, conversion assumptions and expansion gates are HappyBee planning proposals. The pesticide-risk and honey-origin features in section 10 are future product ideas, not existing capabilities.
 
