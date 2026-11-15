@@ -67,8 +67,20 @@ For the Orchard target zones (P01–P06), the data was deliberately selected and
 To demonstrate why optical data alone is insufficient and must be fused with active microwave sensors (SAR/NISAR), we evaluated the exact same target zones using Sentinel-1 C-band radar on the identical date (2026-04-17).
 _(By comparing these SAR images with the previously evaluated NDVI layer, the critical advantage of radar becomes visually indisputable.)_
 
+Reproducibility:
+1. Open the Open the link.dataspace.copernicus.eu/xu3m
+2. Download our Target Zones (aka. parcels.geojson) and the nearby natura2000 zone (aka. natura2000.geojson) from our github repository.
+/Natura 2000 is a pan-European ecological network of protected areas established to ensure the long-term survival of the European Union's most valuable and threatened species and habitats. Strict compliance with its governing legal frameworks—specifically the EU Birds and Habitats Directives—is mandatory for agricultural and land-use projects to prevent ecological degradation and avoid severe legal or financial penalties./_
+-Target zones (parcels.geojson): https://github.com/gabboraron/NASA_SpaceAppsChallenge2026-Terra_and_Luna_Analytics/blob/main/data/parcels.geojson
+-natura2000 zone (natura2000.geojson): https://github.com/gabboraron/NASA_SpaceAppsChallenge2026-Terra_and_Luna_Analytics/blob/main/data/natura2000.geojson
+3. Drag and drop the parcels.geojson and the natura2000.geojson file directly into your Copernicus Browser window to instantly overlay the exact parcel boundaries (P01–P18 and nearby natura2000).
+
+
 Sentinel-1 IW VV+VH (RGB Ratio)
 <img width="1319" height="852" alt="P01-P06- Orchards - 2026-04-17 SAR RGB Ratio" src="https://github.com/user-attachments/assets/5c8d1b97-cdb7-4b75-aec5-7457bc66f3b4" />
 <img width="1319" height="852" alt="P01-P06- Orchards - B - 2026-04-17 SAR RGB Ratio" src="https://github.com/user-attachments/assets/8f20c75d-0135-4ef8-a451-09e578d4bd3d" />
 **Target Parcels (Orange Outlines): The structural geometry of the orchards is perfectly maintained. The radar pulse penetrates the thin cirrus clouds, completely ignoring the atmospheric interference that degraded the optical response.**
 **Cloud-Covered Zone (Green Dashed Circle): While the optical NDVI image showed a massive, artificial "black hole" (False low NDVI) in the center of the scene due to thick cloud shadow, the SAR composite reveals the uninterrupted structural backscatter of the landscape below.**
+
+Sentinel-1 IW VV+VH (VH Decibel gamma0)
+<img width="2576" height="1664" alt="P01-P06- Orchards - 2026-04-17 SAR VH Decibel" src="https://github.com/user-attachments/assets/0cc462a3-d1d3-4a35-be2b-38a77a8ea010" />
