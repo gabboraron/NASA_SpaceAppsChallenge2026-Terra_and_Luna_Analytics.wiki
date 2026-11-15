@@ -3,6 +3,7 @@ ________________________________________________________________________________
 * [The problem](problem.md)
 * [Business model](Businessmodel.md)
   * [Business cases](businesscases.md)
+  * [Go-to-market](gotomarket.md)
 * [Data sources](Datasources.md)
 * [Data pipeline](Data-Pipeline.md)
 * [Model Workflow](workflow.md)
