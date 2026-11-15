@@ -31,5 +31,10 @@ P01-P06-A-  Orchards - 2026-04-17 True Color
 * Exhibits a clear, linear striped texture typical of parallel tree rows and alleys.
 * Thick cloud shadows and thin cirrus clouds nearby demonstrate severe optical interference over the landscape.
 
+P01-P06-B-  Orchards - 2026-04-17 False Color
+<img width="1755" height="1136" alt="P01-P06-B-  Orchards - 2026-04-17 False Color" src="https://github.com/user-attachments/assets/ccaac740-79d5-460d-9982-471223c59f58" />
+* Target Parcel (Yellow): Maintains a clean, uncontaminated mottled red signal indicating healthy phenological activity.
+* Red Circle (Degraded Signal): In adjacent areas, cloud shadows completely artificially darken and degrade the vegetation signal.
+
 **The Strategic Selection of P01–P06 and the Case for Active Sensors (SAR/NISAR)**
 For the Orchard target zones (P01–P06), the data was deliberately selected and visually verified to ensure that the True Color, False Color (CIR), and NDVI values within the specific parcel boundaries remain completely uncontaminated by atmospheric interference, providing true Bottom-of-Atmosphere (BOA) surface reflectance. However, the thin cloud cover visible in the broader surrounding area was intentionally kept in the scene to illustrate a critical vulnerability of optical remote sensing: the inherent danger of mosaic clustering and temporal NDVI averaging under partial or cirrus cloud conditions. Relying solely on optical mosaics in such areas would artificially degrade the vegetation signal and lead to false phenological classifications. This specific atmospheric limitation unequivocally demonstrates the necessity of integrating active sensor data, namely Sentinel-1 SAR and the newly operational NISAR. While NISAR's data archive is currently in its early stages with limited historical depth, its initial acquisitions are already proving highly valuable for structural observation. As this dataset expands, this multi-sensor microwave fusion represents a major future breakthrough, ensuring continuous, reliable canopy monitoring and uncompromised time-series analysis regardless of spring weather anomalies.
