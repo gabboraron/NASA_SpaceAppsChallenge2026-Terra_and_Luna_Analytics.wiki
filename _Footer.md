@@ -1,3 +1,3 @@
 ***
-_[Project page](https://www.spaceappschallenge.org/2026/find-a-team/terra-and-luna-analytics/?tab=project) at [NASA Space Apps](https://www.spaceappschallenge.org/) site | [Microsoft Azure web app](https://pollination.happyhill-b1bb4730.northeurope.azurecontainerapps.io/)_
+_[Project page](https://www.spaceappschallenge.org/2026/find-a-team/terra-and-luna-analytics/?tab=project) at [NASA Space Apps](https://www.spaceappschallenge.org/) site | [Web App](https://happybee.happyhill-b1bb4730.northeurope.azurecontainerapps.io/) hosted on Microsoft Azure_
 ***
