@@ -9,6 +9,15 @@ To maximize efficiency, all analog validations and spectral layer renderings wer
 
 <img width="2400" height="1792" alt="4_Multi-Spectral Phenological Validaiton" src="https://github.com/user-attachments/assets/23a07568-88a0-4901-a388-552741da69ac" />
 
+The following matrix defines our manual visual interpretation keys across the selected parcel categories:
+
+| Sample Category | Optimal Phenological Window | Parcel Shape and Geometry | Spatial Texture (True / False Color) | Spectral Response (CIR / NDVI) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Orchards**<br>(*P01–P06*) | Peak bloom and early leaf-out<br>(*2026-04-17*) | Regular rectangular or polygonal plantation blocks | **Linear, striped** (rows and tillage alleys) | Moderately bright, banded red (CIR); moderate green NDVI (0.45–0.65) |
+| **Arable Land**<br>(*P07–P11*) | Spring vs. autumn crop contrast specific to this geolocation and climate zone<br>(*2026-05-20*) | Large-scale agricultural fields with sharp, straight boundaries | **Homogeneous, smooth** (lacking woody texture or row spacing) | Bimodal: vivid red / dark green (winter crops) or bare brown soil / low NDVI (spring row crops) |
+| **Black Locust**<br>(*P12–P15*) | Late leaf-out and flowering surge<br>(*2026-05-20*) | Irregular, broken-line forest patches and narrow shelterbelts | **Closed, uneven**, pale flowering patches | Deep, saturated, slightly mottled red (CIR); high, dark green NDVI (>0.70) |
+| **Grassland**<br>(*P16–P18*) | Early spring vegetative onset<br>(*2026-03-16*) | Variable, often semi-natural boundaries | **Fine herbaceous surface** devoid of woody structures | Subdued pinkish-red (CIR); low-to-moderate green NDVI (0.30–0.50) |
+
 Reproducibility:
 1. Open the Open the link.dataspace.copernicus.eu/8tau : This loads the exact Sentinel-2 L2A optical bands, date, and cloud constraints.
 2. Download our Target Zones (aka. parcels.geojson) and the nearby natura2000 zone (aka. natura2000.geojson) from our github repository.
