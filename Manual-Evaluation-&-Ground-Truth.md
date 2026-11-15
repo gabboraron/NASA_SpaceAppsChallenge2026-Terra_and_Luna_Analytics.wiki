@@ -71,6 +71,12 @@ P12-P15-A-  Black Locust - 2026-05-20 True Color
 * The target parcels are characterized by irregular, broken-line forest patches and narrow shelterbelts, contrasting sharply with the structured geometry of surrounding agricultural fields.
 * The canopy appears closed and uneven, featuring distinct pale flowering patches indicative of the peak bloom period.
 
+P12-P15-B-  Black Locust - 2026-05-20 False Color
+<img width="720" height="466" alt="P12-P15-B-  Black Locust - 2026-05-20 False Color" src="https://github.com/user-attachments/assets/05c0e058-4959-4a84-9d54-e5e9ec4c64b9" />
+
+P12-P15-C-  Black Locust - 2026-05-20 NDVI
+<img width="718" height="468" alt="P12-P15-C-  Black Locust - 2026-05-20 NDVI" src="https://github.com/user-attachments/assets/1982ab01-39ed-4023-8b9e-e279f03941d5" />
+
 ## The Strategic Selection of P01–P06 and the Case for Active Sensors (SAR/NISAR)
 For the Orchard target zones (P01–P06), the data was deliberately selected and visually verified to ensure that the True Color, False Color (CIR), and NDVI values within the specific parcel boundaries remain completely uncontaminated by atmospheric interference, providing true Bottom-of-Atmosphere (BOA) surface reflectance. However, the thin cloud cover visible in the broader surrounding area was intentionally kept in the scene to illustrate a critical vulnerability of optical remote sensing: the inherent danger of mosaic clustering and temporal NDVI averaging under partial or cirrus cloud conditions. Relying solely on optical mosaics in such areas would artificially degrade the vegetation signal and lead to false phenological classifications. This specific atmospheric limitation unequivocally demonstrates the necessity of integrating active sensor data, namely Sentinel-1 SAR and the newly operational NISAR. While NISAR's data archive is currently in its early stages with limited historical depth, its initial acquisitions are already proving highly valuable for structural observation. As this dataset expands, this multi-sensor microwave fusion represents a major future breakthrough, ensuring continuous, reliable canopy monitoring and uncompromised time-series analysis regardless of spring weather anomalies.
 
